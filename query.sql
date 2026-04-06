@@ -25,3 +25,7 @@ INSERT INTO users (name, status) VALUES
     ('Hannah Torres', 'banned'),
     ('Ivan Santos', 'active'),
     ('Julia Mendoza', 'active');
+
+-- Count active users
+SELECT COUNT(name) FROM users
+    WHERE status = 'active';
