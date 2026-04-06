@@ -1,6 +1,14 @@
 # SQL Count
 Counts how many rows is present in the table with condition.
 
+## Previews
+
+MySQL Preview
+![MySQL Preview](mysql_preview.png)
+
+PostgreSQL Preview
+![PostgreSQL Preview](postgresql_preview.png)
+
 ## Prerequisites
 - PHPMyAdmin (Usually with XAMPP, for MySQL)
 - PostgreSQL Server (Local, for PostgreSQL)
